@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413310932783",
+    "project_id": "doom-sunner",
+    "storage_bucket": "doom-sunner.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413310932783:android:b0d011127d61fef33033da",
+        "android_client_info": {
+          "package_name": "com.example.doomsunner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbWbW7n6BUYlBNUhVSDQ6UxaWZw0nyeFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
